@@ -16,5 +16,6 @@ public class GitTest {
         System.out.println("Hello, hot-fix Test!");
         System.out.println("Hello, hot-fix Test!");
         System.out.println("Hello, hot-fix Test!");
+        System.out.println("Hello, pull Test!");
     }
 }
